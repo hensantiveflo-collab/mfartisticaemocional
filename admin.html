@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin | MF Artística Emocional</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;background:#f7efe5;color:#2e2521;margin:0}
+header{background:#3d2922;color:white;padding:22px;text-align:center}
+.container{max-width:1100px;margin:30px auto;padding:20px}
+.panel{background:white;border-radius:24px;padding:25px;box-shadow:0 15px 35px rgba(0,0,0,.12);margin-bottom:25px}
+h2{color:#3d2922}label{font-weight:800;display:block;margin-top:14px}
+input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin-top:6px;font-size:15px}
+textarea{min-height:80px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+button,a.btn{border:0;background:#3d2922;color:white;padding:13px 18px;border-radius:20px;font-weight:900;cursor:pointer;text-decoration:none;display:inline-block;margin-top:16px}
+button:hover,a.btn:hover{background:#c9a227}
+pre{background:#241c19;color:#fff;padding:18px;border-radius:18px;overflow:auto;max-height:420px}
+.note{color:#756a66;line-height:1.6}.danger{background:#8a2d2d}
+</style>
+</head>
+<body>
+<header><h1>Administrador de Catálogo</h1><p>MF Artística Emocional</p></header>
+<div class="container">
+  <div class="panel">
+    <h2>1) Cargar catalogo.json actual</h2>
+    <p class="note">Selecciona tu archivo <b>catalogo.json</b>. Luego agrega productos y descarga el nuevo JSON.</p>
+    <input type="file" id="fileInput" accept=".json">
+    <button onclick="limpiarCatalogo()" class="danger">Iniciar catálogo vacío</button>
+    <a class="btn" href="index.html">Ver tienda</a>
+  </div>
+
+  <div class="panel">
+    <h2>2) Agregar producto</h2>
+    <div class="grid">
+      <div><label>Categoría</label><input id="categoria" placeholder="Artesanias"></div>
+      <div><label>Subcategoría</label><input id="subcategoria" placeholder="Religiosos"></div>
+      <div><label>Nombre</label><input id="nombre" placeholder="Recuerdo religioso"></div>
+      <div><label>Precio</label><input id="precio" placeholder="₡8.500"></div>
+      <div><label>Etiqueta</label><input id="etiqueta" placeholder="Nuevo"></div>
+      <div><label>Ruta de imagen</label><input id="imagen" placeholder="Artesanias/Religiosos/foto1.jpg"></div>
+    </div>
+    <label>Descripción</label>
+    <textarea id="descripcion" placeholder="Descripción corta del producto"></textarea>
+    <button onclick="agregarProducto()">Agregar producto</button>
+    <button onclick="descargarJSON()">Descargar catalogo.json</button>
+  </div>
+
+  <div class="panel">
+    <h2>3) Productos actuales: <span id="count">0</span></h2>
+    <pre id="preview">[]</pre>
+  </div>
+</div>
+
+<script>
+let catalogo = [];
+
+const ejemploInicial = [
+  {
+    "categoria":"Artesanias",
+    "subcategoria":"Baby Shower",
+    "nombre":"Detalle Baby Shower",
+    "precio":"₡8.500",
+    "descripcion":"Recuerdo artesanal personalizado para Baby Shower.",
+    "imagen":"Artesanias/Baby Shower/foto1.jpg",
+    "etiqueta":"Baby Shower"
+  }
+];
+
+document.getElementById("fileInput").addEventListener("change", function(e){
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = function(ev){
+    try{
+      catalogo = JSON.parse(ev.target.result);
+      actualizarPreview();
+      alert("Catálogo cargado correctamente.");
+    }catch(err){
+      alert("Error: el archivo no es un JSON válido.");
+    }
+  };
+  reader.readAsText(file);
+});
+
+function limpiarCatalogo(){
+  if(confirm("¿Seguro que quieres iniciar un catálogo vacío?")){
+    catalogo = [];
+    actualizarPreview();
+  }
+}
+
+function agregarProducto(){
+  const producto = {
+    categoria: document.getElementById("categoria").value.trim(),
+    subcategoria: document.getElementById("subcategoria").value.trim(),
+    nombre: document.getElementById("nombre").value.trim(),
+    precio: document.getElementById("precio").value.trim(),
+    descripcion: document.getElementById("descripcion").value.trim(),
+    imagen: document.getElementById("imagen").value.trim(),
+    etiqueta: document.getElementById("etiqueta").value.trim()
+  };
+
+  if(!producto.categoria || !producto.subcategoria || !producto.nombre || !producto.imagen){
+    alert("Completa mínimo: categoría, subcategoría, nombre e imagen.");
+    return;
+  }
+
+  catalogo.push(producto);
+  actualizarPreview();
+
+  ["categoria","subcategoria","nombre","precio","descripcion","imagen","etiqueta"].forEach(id => document.getElementById(id).value = "");
+}
+
+function descargarJSON(){
+  const data = JSON.stringify(catalogo, null, 2);
+  const blob = new Blob([data], {type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "catalogo.json";
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function actualizarPreview(){
+  document.getElementById("preview").textContent = JSON.stringify(catalogo, null, 2);
+  document.getElementById("count").textContent = catalogo.length;
+}
+
+catalogo = ejemploInicial;
+actualizarPreview();
+</script>
+</body>
+</html>

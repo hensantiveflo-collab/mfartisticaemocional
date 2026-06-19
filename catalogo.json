@@ -1,0 +1,286 @@
+{
+  "negocio": {
+    "nombre": "MF Artística Emocional",
+    "whatsapp": "50684774081",
+    "facebook": "https://www.facebook.com/",
+    "instagram": "https://www.instagram.com/",
+    "tiktok": "",
+    "logo": "assets/logo.jpeg"
+  },
+  "subcategoriasExtra": {
+    "Artesanías": [
+      "Adornos con Movimiento",
+      "Atrapasueños",
+      "Baby Shower",
+      "Best Sellers",
+      "Cajas Botellas de Licores",
+      "Horóscopo Chino",
+      "Incienso",
+      "Joyeros",
+      "Multicapa",
+      "Navidad",
+      "Pareja",
+      "Porta Llaveros",
+      "Portarretrato",
+      "Posa Vasos",
+      "Recuerdos Fúnebres",
+      "Religiosos",
+      "San Valentín",
+      "Soporte Para Celular"
+    ]
+  },
+  "galeria": [
+    {
+      "titulo": "Fotograbados personalizados",
+      "imagen": "assets/galeria/fotograbados.jpg"
+    },
+    {
+      "titulo": "Llaveros artesanales",
+      "imagen": "assets/galeria/llaveros.jpg"
+    },
+    {
+      "titulo": "Bisutería artesanal",
+      "imagen": "assets/galeria/bisuteria.jpg"
+    },
+    {
+      "titulo": "Recuerdos religiosos",
+      "imagen": "assets/galeria/recuerdos-religiosos.jpg"
+    },
+    {
+      "titulo": "Diseños multicapa",
+      "imagen": "assets/galeria/multicapa.jpg"
+    },
+    {
+      "titulo": "Detalles para regalo",
+      "imagen": "assets/galeria/regalos.jpg"
+    }
+  ],
+  "testimonios": [
+    {
+      "nombre": "Cliente satisfecha",
+      "texto": "Excelente atención y el producto quedó muy bonito. Se nota el cuidado en los detalles.",
+      "estrellas": 5
+    },
+    {
+      "nombre": "Pedido personalizado",
+      "texto": "Me ayudaron a ajustar la idea y el resultado final fue mejor de lo esperado.",
+      "estrellas": 5
+    },
+    {
+      "nombre": "Compra en Costa Rica",
+      "texto": "Buena comunicación por WhatsApp, entrega coordinada y producto de calidad.",
+      "estrellas": 5
+    }
+  ],
+  "productos": [
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Anillos",
+      "nombre": "Anillo artesanal dorado",
+      "precio": "₡3.500",
+      "descripcion": "Anillo personalizado hecho a mano.",
+      "imagen": "assets/bisuteria/anillos/anillo1.jpg",
+      "video": "assets/bisuteria/anillos/anillo1.mp4",
+      "etiqueta": "Nuevo",
+      "vendidas": 18
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Collares",
+      "nombre": "Collar artesanal personalizado",
+      "precio": "₡6.500",
+      "descripcion": "Collar elegante con diseño artesanal.",
+      "imagen": "assets/bisuteria/collares/collar1.jpg",
+      "video": "assets/bisuteria/collares/collar1.mp4",
+      "etiqueta": "Top",
+      "vendidas": 32
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Cadenas",
+      "nombre": "Cadena para dije personalizado",
+      "precio": "₡5.500",
+      "descripcion": "Cadena ideal para combinar con dijes especiales.",
+      "imagen": "assets/bisuteria/cadenas/cadena1.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 15
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Aretes",
+      "nombre": "Aretes Con Perlitas y Mostacilla",
+      "precio": "₡4.500",
+      "descripcion": "Aretes ligeros y elegantes.",
+      "imagen": "assets/Bisuteria/Aretes/Aretes Ojo Turco/Aretes Con Perlitas y Mostacilla3.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 22
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Aretes",
+      "nombre": "Aretes Ojo Turco",
+      "precio": "₡3.500",
+      "descripcion": "Aretes ligeros y elegantes.",
+      "imagen": "assets/Bisuteria/Aretes/Aretes Ojo Turco/Aretes ojo turco1.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 20
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Aretes",
+      "nombre": "Cristal Checo",
+      "precio": "₡3.500",
+      "descripcion": "Aretes ligeros y elegantes.",
+      "imagen": "assets/Bisuteria/Aretes/Aretes Ojo Turco/Aretes Cristal Checo2.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 20
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Aretes",
+      "nombre": "Perlias con Cristal en forma de Gota",
+      "precio": "₡3.500",
+      "descripcion": "Aretes ligeros y elegantes.",
+      "imagen": "assets/Bisuteria/Aretes/Aretes Ojo Turco/Perlias con Cristal en forma de Gota4.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 20
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Aretes",
+      "nombre": "Perlias con Cristal en forma de Gota",
+      "precio": "₡3.500",
+      "descripcion": "Aretes ligeros y elegantes.",
+      "imagen": "assets/Bisuteria/Aretes/Aretes Ojo Turco/Aretes con Cristal Checo5.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 20
+    },
+    {
+      "categoria": "Bisutería",
+      "subcategoria": "Aretes",
+      "nombre": "Perlitas con Cristal Checo",
+      "precio": "₡3.500",
+      "descripcion": "Aretes ligeros y elegantes.",
+      "imagen": "assets/Bisuteria/Aretes/Aretes Ojo Turco/Perlitas con Cristal Checo6.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 20
+    },
+     {
+      "categoria": "Bisutería",
+      "subcategoria": "Aretes",
+      "nombre": "Arete Compuesto de Cristal Checo7",
+      "precio": "₡3.500",
+      "descripcion": "Aretes ligeros y elegantes.",
+      "imagen": "assets/Bisuteria/Aretes/Aretes Ojo Turco/Arete Compuesto de Cristal Checo7.jpg",
+      "video": "",
+      "etiqueta": "Nuevo",
+      "vendidas": 20
+    },
+    {
+      "categoria": "Artesanías",
+      "subcategoria": "Llaveros Comunes",
+      "nombre": "Huellita de Gato",
+      "precio": "₡1.500",
+      "descripcion": "Llavero artesanal para regalo o recuerdo.",
+      "imagen": "assets/artesanias/LLaveros Comunes/llavero  huellita de gato/llavero huellita de gato1.jpg",
+      "video": "",
+      "etiqueta": "Artesanía",
+      "vendidas": 45
+    },
+    {
+      "categoria": "Artesanías",
+      "subcategoria": "Llaveros Flexibles",
+      "nombre": "Llavero flexible dachshund",
+      "precio": "₡2.200",
+      "descripcion": "Llavero flexible artesanal con movimiento.",
+      "imagen": "assets/artesanias/LLaveros Comunes/Llaveros flexibles/LLavero Flexible dachshund/llavero-perrito-salchicha1.jpg",
+      "video": "assets/artesanias/LLaveros Comunes/Llaveros flexibles/LLavero Flexible dachshund/llavero-perrito-salchicha1.mp4",
+      "etiqueta": "Artesanía",
+      "vendidas": 45
+    },
+    {
+      "categoria": "Artesanías",
+      "subcategoria": "Llaveros Flexibles",
+      "nombre": "Llavero flexible turtle",
+      "precio": "₡2.200",
+      "descripcion": "Llavero flexible artesanal con movimiento.",
+      "imagen": "/assets/artesanias/llaveros flexibles/llavero flexible Turtle/llavero-turtle2.jpg",
+      "video": "/assets/artesanias/llaveros flexibles/llavero flexible Turtle/llavero-turtle2.mp4",
+      "etiqueta": "Artesanía",
+      "vendidas": 45
+    },
+    {
+      "categoria": "Artesanías",
+      "subcategoria": "Cuadros",
+      "nombre": "Cuadro decorativo artesanal",
+      "precio": "₡12.000",
+      "descripcion": "Cuadro decorativo con diseño especial.",
+      "imagen": "assets/artesanias/cuadros/cuadro1.jpg",
+      "video": "",
+      "etiqueta": "Decoración",
+      "vendidas": 12
+    },
+    {
+      "categoria": "Religiosos",
+      "subcategoria": "Bautizo",
+      "nombre": "Recuerdo para bautizo",
+      "precio": "₡8.500",
+      "descripcion": "Detalle religioso personalizado para bautizo.",
+      "imagen": "assets/religiosos/bautizo/bautizo1.jpg",
+      "video": "assets/religiosos/bautizo/bautizo1.mp4",
+      "etiqueta": "Religioso",
+      "vendidas": 28
+    },
+    {
+      "categoria": "Religiosos",
+      "subcategoria": "Primera Comunión",
+      "nombre": "Recuerdo de Primera Comunión",
+      "precio": "₡9.000",
+      "descripcion": "Detalle especial para Primera Comunión.",
+      "imagen": "assets/religiosos/comunion/comunion1.jpg",
+      "video": "",
+      "etiqueta": "Religioso",
+      "vendidas": 25
+    },
+    {
+      "categoria": "Personalizados",
+      "subcategoria": "Fotograbado",
+      "nombre": "Fotograbado personalizado",
+      "precio": "₡22.800",
+      "descripcion": "Fotograbado en material personalizado.",
+      "imagen": "/assets/artesanias/Personalizados/Fotograbado placa Inoxidable/Fotograbado placa Inoxidable1.jpg",
+      "video": "assets/personalizados/fotograbado/fotograbado1.mp4",
+      "etiqueta": "Personalizado",
+      "vendidas": 52
+    },
+    {
+      "categoria": "Vectores",
+      "subcategoria": "SVG",
+      "nombre": "Vector SVG para corte láser",
+      "precio": "₡5.000",
+      "descripcion": "Archivo digital listo para corte o grabado.",
+      "imagen": "assets/vectores/svg/vector1.jpg",
+      "video": "",
+      "etiqueta": "Digital",
+      "vendidas": 10
+    },
+    {
+      "categoria": "Vectores",
+      "subcategoria": "LightBurn",
+      "nombre": "Archivo LightBurn",
+      "precio": "₡6.000",
+      "descripcion": "Diseño preparado para LightBurn.",
+      "imagen": "assets/vectores/lightburn/lightburn1.jpg",
+      "video": "",
+      "etiqueta": "Digital",
+      "vendidas": 9
+    }
+  ]
+}
